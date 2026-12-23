@@ -1,0 +1,214 @@
+{
+  "sklearn_version": "1.9.1",
+  "seed": 42,
+  "heart": {
+    "rows": 303,
+    "train_rows": 242,
+    "test_rows": 61,
+    "positive_rate": 0.455,
+    "baseline_accuracy": 0.541,
+    "models": {
+      "Decision Tree": {
+        "accuracy": 0.721,
+        "precision": 0.867,
+        "recall": 0.464,
+        "f1": 0.605,
+        "roc_auc": 0.808,
+        "accuracy_95ci": [
+          0.607,
+          0.836
+        ],
+        "confusion_matrix": [
+          [
+            31,
+            2
+          ],
+          [
+            15,
+            13
+          ]
+        ],
+        "cv_roc_auc": 0.849,
+        "best_params": {
+          "criterion": "gini",
+          "max_depth": 4,
+          "min_samples_leaf": 20
+        }
+      },
+      "SVM": {
+        "accuracy": 0.852,
+        "precision": 0.88,
+        "recall": 0.786,
+        "f1": 0.83,
+        "roc_auc": 0.915,
+        "accuracy_95ci": [
+          0.754,
+          0.934
+        ],
+        "confusion_matrix": [
+          [
+            30,
+            3
+          ],
+          [
+            6,
+            22
+          ]
+        ],
+        "cv_roc_auc": 0.92,
+        "best_params": {
+          "C": 1,
+          "gamma": 0.01,
+          "kernel": "rbf"
+        }
+      },
+      "Neural Network": {
+        "accuracy": 0.836,
+        "precision": 0.875,
+        "recall": 0.75,
+        "f1": 0.808,
+        "roc_auc": 0.909,
+        "accuracy_95ci": [
+          0.738,
+          0.918
+        ],
+        "confusion_matrix": [
+          [
+            30,
+            3
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "cv_roc_auc": 0.916,
+        "best_params": {
+          "alpha": 0.1,
+          "hidden_layer_sizes": [
+            32
+          ]
+        }
+      }
+    },
+    "default_model": "SVM",
+    "importance": {
+      "ca": 0.0869,
+      "cp": 0.0329,
+      "thal": 0.0257,
+      "thalach": 0.0158,
+      "oldpeak": 0.0152,
+      "sex": 0.0064,
+      "trestbps": 0.0057,
+      "exang": 0.0051,
+      "restecg": 0.0012,
+      "age": 0.0009,
+      "chol": -0.0004,
+      "fbs": -0.0007,
+      "slope": -0.0053
+    }
+  },
+  "diabetes": {
+    "rows": 768,
+    "train_rows": 614,
+    "test_rows": 154,
+    "positive_rate": 0.349,
+    "baseline_accuracy": 0.649,
+    "models": {
+      "Decision Tree": {
+        "accuracy": 0.721,
+        "precision": 0.617,
+        "recall": 0.537,
+        "f1": 0.574,
+        "roc_auc": 0.823,
+        "accuracy_95ci": [
+          0.649,
+          0.786
+        ],
+        "confusion_matrix": [
+          [
+            82,
+            18
+          ],
+          [
+            25,
+            29
+          ]
+        ],
+        "cv_roc_auc": 0.792,
+        "best_params": {
+          "criterion": "entropy",
+          "max_depth": 6,
+          "min_samples_leaf": 20
+        }
+      },
+      "SVM": {
+        "accuracy": 0.708,
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.545,
+        "roc_auc": 0.805,
+        "accuracy_95ci": [
+          0.636,
+          0.779
+        ],
+        "confusion_matrix": [
+          [
+            82,
+            18
+          ],
+          [
+            27,
+            27
+          ]
+        ],
+        "cv_roc_auc": 0.846,
+        "best_params": {
+          "C": 1,
+          "gamma": 0.01,
+          "kernel": "rbf"
+        }
+      },
+      "Neural Network": {
+        "accuracy": 0.714,
+        "precision": 0.614,
+        "recall": 0.5,
+        "f1": 0.551,
+        "roc_auc": 0.818,
+        "accuracy_95ci": [
+          0.643,
+          0.779
+        ],
+        "confusion_matrix": [
+          [
+            83,
+            17
+          ],
+          [
+            27,
+            27
+          ]
+        ],
+        "cv_roc_auc": 0.849,
+        "best_params": {
+          "alpha": 0.1,
+          "hidden_layer_sizes": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    "default_model": "Neural Network",
+    "importance": {
+      "Glucose": 0.1267,
+      "Pregnancies": 0.0342,
+      "BMI": 0.0188,
+      "Age": 0.0173,
+      "DiabetesPedigreeFunction": 0.0095,
+      "Insulin": 0.0089,
+      "SkinThickness": 0.0044,
+      "BloodPressure": -0.0023
+    }
+  }
+}
